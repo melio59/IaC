@@ -1,4 +1,3 @@
-# Terraform files
 *.tfstate
 *.tfstate.*
 *.tfstate.backup
@@ -6,15 +5,24 @@
 .terraform.lock.hcl
 terraform.tfstate.d/
 
-# Terraform executable (Windows)
+
 terraform.exe
 
-# Crash log files
+
 crash.log
 crash.*.log
 
-# Test files
+
 test-validation.tfvars
+
+
+*.pem
+*.ppk
+deployer-key*
+
+!
+*.credentials
+.aws/
 
 # OS files
 .DS_Store
