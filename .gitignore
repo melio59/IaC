@@ -1,0 +1,28 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.d/
+
+# Terraform executable (Windows)
+terraform.exe
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Test files
+test-validation.tfvars
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
